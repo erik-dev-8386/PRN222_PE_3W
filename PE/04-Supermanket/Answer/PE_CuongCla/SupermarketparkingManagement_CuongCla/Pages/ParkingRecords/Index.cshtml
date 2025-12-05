@@ -1,0 +1,103 @@
+﻿@page
+@model SupermarketparkingManagement_CuongCla.Pages.ParkingRecords.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+
+<div class="card shadow-sm mb-4">
+    <div class="card-body">
+        <h5 class="card-title text-primary mb-3"><i class="bi bi-search me-2"></i> Search Records</h5>
+        <form asp-page="./Index" method="get">
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <label for="vehiclePlate" class="form-label">Vehicle Plate</label>
+                    <input type="text" class="form-control" id="vehiclePlate" name="VehiclePlate" value="@Model.VehiclePlate" placeholder="e.g., 29A-12345" />
+                </div>
+                <div class="col-md-4">
+                    <label for="checkInTime" class="form-label">Check-In Time</label>
+                    <input type="date" class="form-control" id="checkInTime" name="CheckInTime" value="@(Model.CheckInTime?.ToString("yyyy-MM-dd"))" />
+                </div>
+            </div>
+            <div class="d-flex justify-content-end mt-3">
+                <button class="btn btn-primary me-2" type="submit">
+                    <i class="bi bi-search me-1"></i> Search
+                </button>
+                <a class="btn btn-outline-secondary" asp-page="./Index">
+                    Clear
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ParkingRecord[0].VehiclePlate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ParkingRecord[0].CheckInTime)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ParkingRecord[0].CheckOutTime)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ParkingRecord[0].ParkingSlot)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ParkingRecord[0].FeePaid)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ParkingRecord[0].VehicleType)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.ParkingRecord) {
+        <tr class="js-pagination-item">
+            <td>
+                @Html.DisplayFor(modelItem => item.VehiclePlate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CheckInTime)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CheckOutTime)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ParkingSlot)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FeePaid)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.VehicleType.TypeName)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.RecordId">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.RecordId">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.RecordId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+
+<div class="js-pagination" style="display: none; margin-top: 20px;"></div>
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/pagination.js"></script>
+
+<script>
+    generatePagination('.js-pagination', '.js-pagination-item', 3, 'Prev', 'Next');
+</script>
+

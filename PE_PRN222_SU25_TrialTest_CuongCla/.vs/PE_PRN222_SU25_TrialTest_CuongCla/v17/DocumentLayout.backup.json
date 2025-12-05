@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\hubs\\lionhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\hubs\\lionhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4D6B122-9376-4D4B-8B37-051A11EED45A}|LionPetManagement.Repositories\\LionPetManagement.Repositories.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement.repositories\\models\\lionprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4D6B122-9376-4D4B-8B37-051A11EED45A}|LionPetManagement.Repositories\\LionPetManagement.Repositories.csproj|solutionrelative:lionpetmanagement.repositories\\models\\lionprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|d:\\prn222\\\u0111\u1EC1 thi pe\\pe_prn222_su25_trialtest_cuongcla\\lionpetmanagement_cuongcla\\pages\\lionprofiles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE45AAA8-7526-46DA-A75F-F6F8EBB55AF7}|LionPetManagement_CuongCla\\LionPetManagement_CuongCla.csproj|solutionrelative:lionpetmanagement_cuongcla\\pages\\lionprofiles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-08T08:52:12.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Create.cshtml.cs",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Create.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Create.cshtml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T16:27:38.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T16:27:26.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Search.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Search.cshtml",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Search.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Search.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T16:22:48.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Index.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Index.cshtml",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Index.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T16:18:51.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Edit.cshtml",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Edit.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T16:20:21.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LionHub.cs",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Hubs\\LionHub.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Hubs\\LionHub.cs",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Hubs\\LionHub.cs",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Hubs\\LionHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:14:06.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Delete.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Delete.cshtml",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Delete.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Delete.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T16:28:58.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LionProfile.cs",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement.Repositories\\Models\\LionProfile.cs",
+              "RelativeDocumentMoniker": "LionPetManagement.Repositories\\Models\\LionProfile.cs",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement.Repositories\\Models\\LionProfile.cs",
+              "RelativeToolTip": "LionPetManagement.Repositories\\Models\\LionProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:12:56.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Delete.cshtml.cs",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Delete.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T16:27:45.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Details.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Details.cshtml",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Details.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Details.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T16:13:36.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T00:39:38.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T00:31:35.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Index.cshtml.cs",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Index.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:42:12.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Edit.cshtml.cs",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Edit.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:14:12.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Details.cshtml.cs",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Details.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:14:09.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Create.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Create.cshtml",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Pages\\LionProfiles\\Create.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Pages\\LionProfiles\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T07:24:03.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Program.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongCla\\Program.cs",
+              "ToolTip": "D:\\PRN222\\\u0110\u1EC1 Thi PE\\PE_PRN222_SU25_TrialTest_CuongCla\\LionPetManagement_CuongCla\\Program.cs",
+              "RelativeToolTip": "LionPetManagement_CuongCla\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:11:25.098Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 888,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
